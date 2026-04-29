@@ -1,0 +1,1 @@
+Truify is an app that lets users interface with Alberta cgovernment
